@@ -1,0 +1,117 @@
+/* RTL website styles - inspired by the Figma layout */
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#7c3aed;
+  --glass: rgba(255,255,255,0.03);
+  font-family: 'Cairo', sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(180deg, #06070a 0%, #0b0f19 100%);
+  color:#e6eef8;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+/* container */
+.container{
+  max-width:1100px;
+  margin:0 auto;
+  padding:20px;
+}
+
+/* topbar */
+.topbar{
+  border-bottom:1px solid rgba(255,255,255,0.03);
+  backdrop-filter: blur(6px);
+  position:sticky;
+  top:0;
+  z-index:30;
+  background: linear-gradient(180deg, rgba(6,7,10,0.6), rgba(6,7,10,0.4));
+}
+.topbar .container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand{display:flex; gap:12px; align-items:center}
+.logo{width:56px; height:56px; border-radius:10px; background:var(--accent); padding:8px; box-shadow: 0 6px 18px rgba(124,58,237,0.12);}
+.brand h1{margin:0;font-size:18px}
+.subtitle{margin:0;font-size:12px;color:var(--muted)}
+
+/* nav */
+.nav{display:flex; gap:12px; align-items:center}
+.nav a{color:var(--muted); text-decoration:none; padding:8px 12px; border-radius:8px;}
+.nav a:hover{color:#fff; background:rgba(255,255,255,0.03)}
+.btn-primary{background:var(--accent); color:white; padding:8px 14px; border-radius:10px; text-decoration:none;}
+.btn{background:transparent; color:white; padding:8px 14px; border-radius:10px; text-decoration:none; border:1px solid rgba(255,255,255,0.04) }
+.btn-outline{border:1px solid rgba(124,58,237,0.28); color:var(--accent)}
+
+/* hero */
+.hero{padding:48px 0}
+.hero-inner{display:flex; gap:24px; align-items:stretch; justify-content:space-between}
+.hero-text{flex:1; min-width:300px}
+.hero-text h2{font-size:28px; margin:0 0 10px}
+.hero-text p{color:var(--muted); margin:0 0 18px}
+.hero-actions{display:flex; gap:12px}
+
+/* hero cards */
+.hero-cards{width:420px; display:grid; gap:12px; grid-template-columns:1fr}
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding:14px;
+  border-radius:14px;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.6);
+  border:1px solid rgba(255,255,255,0.03);
+}
+.card .title{font-weight:600;margin-bottom:8px}
+.card .meta{color:var(--muted); font-size:13px}
+
+/* section */
+.section{padding:36px 0}
+.gray{background:rgba(255,255,255,0.01); border-top:1px solid rgba(255,255,255,0.02); border-bottom:1px solid rgba(255,255,255,0.02)}
+.section-title{margin:0 0 8px}
+.section-desc{color:var(--muted); margin:0 0 18px}
+
+/* grid */
+.grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(240px,1fr)); gap:16px}
+
+/* project card */
+.project{
+  background:var(--card);
+  border-radius:12px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  min-height:180px;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.project:hover{transform:translateY(-6px); box-shadow: 0 20px 40px rgba(2,6,23,0.6)}
+.project .thumb{height:120px; background-size:cover; background-position:center}
+.project .pbody{padding:12px; flex:1; display:flex; flex-direction:column}
+.pbody .pmeta{display:flex; justify-content:space-between; align-items:center; color:var(--muted); font-size:13px}
+.pbody h4{margin:8px 0 6px}
+.pbody p{margin:0;color:var(--muted); font-size:14px}
+
+/* contact */
+.contact-grid{display:grid; grid-template-columns:1fr 320px; gap:20px; align-items:start}
+label{display:block; margin-bottom:12px; color:var(--muted); font-size:14px}
+input,textarea{width:100%; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:rgba(255,255,255,0.02); color:#e6eef8}
+.form-actions{margin-top:8px}
+.preview{background:var(--glass); padding:16px; border-radius:10px; border:1px solid rgba(255,255,255,0.03)}
+.muted{color:var(--muted); font-size:13px}
+
+/* footer */
+.footer{padding:20px 0; text-align:center; color:var(--muted); border-top:1px solid rgba(255,255,255,0.02); margin-top:30px}
+
+/* responsive */
+@media (max-width:900px){
+  .hero-inner{flex-direction:column-reverse}
+  .contact-grid{grid-template-columns:1fr}
+  .hero-cards{width:100%}
+}

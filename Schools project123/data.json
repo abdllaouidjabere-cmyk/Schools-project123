@@ -1,0 +1,66 @@
+{
+  "featured": [
+    {
+      "title": "لوحة تحكم متجاوبة",
+      "category": "واجهة",
+      "level": "متقدم",
+      "avatar": "https://picsum.photos/seed/dashboard/120/120"
+    },
+    {
+      "title": "موقع متجر إلكتروني",
+      "category": "تجارة إلكترونية",
+      "level": "متوسط",
+      "avatar": "https://picsum.photos/seed/shop/120/120"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Masarr - لعبة قياس ضغط العمل",
+      "type": "تطبيق ويب",
+      "date": "مارس 2025",
+      "description": "تطبيق تعليمي يقيس مستويات الضغط ويعرض تقارير يومية.",
+      "image": "https://picsum.photos/seed/p1/800/600"
+    },
+    {
+      "name": "Turjuman - مترجم متعدد",
+      "type": "واجهة",
+      "date": "أبريل 2025",
+      "description": "واجهة بسيطة لترجمة النصوص ودعم ملفات متعددة.",
+      "image": "https://picsum.photos/seed/p2/800/600"
+    },
+    {
+      "name": "Shoply - متجر قوالب",
+      "type": "تجارة إلكترونية",
+      "date": "مايو 2025",
+      "description": "قالب متجر جاهز مع صفحات منتج وسلة دفع وهمية.",
+      "image": "https://picsum.photos/seed/p3/800/600"
+    },
+    {
+      "name": "Dashboard Kit",
+      "type": "لوحة تحكم",
+      "date": "يونيو 2025",
+      "description": "مكتبة مكونات لوحة تحكم مع إحصائيات ونماذج.",
+      "image": "https://picsum.photos/seed/p4/800/600"
+    },
+    {
+      "name": "EduPortal",
+      "type": "منصة تعليمية",
+      "date": "يوليو 2025",
+      "description": "نظام تعليمي بسيط للفصول والدورات.",
+      "image": "https://picsum.photos/seed/p5/800/600"
+    },
+    {
+      "name": "Landing Pro",
+      "type": "صفحة هبوط",
+      "date": "أغسطس 2025",
+      "description": "صفحة هبوط قابلة للتخصيص للترويج للخدمات.",
+      "image": "https://picsum.photos/seed/p6/800/600"
+    }
+  ],
+  "stats": [
+    "عدد القوالب: 24 (تجريبي)",
+    "المستخدمون النشطون: 1,280 (تجريبي)",
+    "المشاريع المنشورة: 6",
+    "آخر تحديث: 14 نوفمبر 2025"
+  ]
+}
